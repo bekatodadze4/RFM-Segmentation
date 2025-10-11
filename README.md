@@ -1,1 +1,1 @@
-# RFM-Segmentation-Project
+# RFM Segmentation Project
